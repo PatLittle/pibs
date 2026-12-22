@@ -12,7 +12,7 @@
       "file": "audit_committee_members.csv",
       "url": "https://www.canada.ca/en/treasury-board-secretariat/services/audit-evaluation/departmental-audit-committees/appointed-members.html",
       "row_count": 141,
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-22",
       "status": "current"
     },
     "cae": {
@@ -59,39 +59,39 @@
       "file": "appointments.csv",
       "url": "https://federal-organizations.canada.ca/gindex.php?lang=en&t=1",
       "row_count": 1431,
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-22",
       "status": "current",
       "profile_count": 196,
       "profile_failures": []
     }
   },
   "disclosures": {
-    "snapshot_date": "2026-12-21",
+    "snapshot_date": "2026-12-22",
     "hospitality": {
-      "raw_count": 68978,
-      "unique_count": 4921,
+      "raw_count": 68993,
+      "unique_count": 4924,
       "source_url": "https://open.canada.ca/data/en/datastore/dump/7b301f1a-2a7a-48bd-9ea9-e0ac4a5313ed?format=json",
-      "sha256": "56dfb7a1c0c75a013cbb4d5ec73d873af446235ee92d0fc0d19cddfd26329042",
-      "bytes": 32700667,
+      "sha256": "2a726982e677f90b145e834e6a4c1bc42fb142fc479b8d851688d7fe7a6113a1",
+      "bytes": 32708758,
       "date_anomaly_count": 3,
       "latest_observed_date": "2026-11-26",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-22",
       "status": "current"
     },
     "travel": {
-      "raw_count": 158979,
-      "unique_count": 15743,
+      "raw_count": 159036,
+      "unique_count": 15746,
       "source_url": "https://open.canada.ca/data/en/datastore/dump/8282db2a-878f-475c-af10-ad56aa8fa72c?format=json",
-      "sha256": "40e4b0622f681ba8a10e10929b099fe7f358bcedd6dd89f82404414abde3e5c8",
-      "bytes": 84640742,
+      "sha256": "d0f8ae7fc5a6c1380b82eaa92264400ca7bf146a77eb07b03620a47cbdfdcf08",
+      "bytes": 84674513,
       "date_anomaly_count": 13,
       "latest_observed_date": "2026-12-01",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-22",
       "status": "current"
     },
     "dpoh": {
       "status": "retained_after_error",
-      "last_attempt": "2026-12-21",
+      "last_attempt": "2026-12-22",
       "source_url": "https://lobbycanada.gc.ca/media/mqbbmaqk/communications_ocl_cal.zip",
       "sha256": "9232d457b8e298a087c940e93a219399c8c0c242c55d28b476142759d8fb1d21",
       "bytes": 25005073,
@@ -139,8 +139,8 @@
       "error": "403 Client Error: Forbidden for url: https://lobbycanada.gc.ca/media/mqbbmaqk/communications_ocl_cal.zip"
     }
   },
-  "oic_snapshot_date": "2026-12-21",
-  "last_attempt": "2026-12-21",
+  "oic_snapshot_date": "2026-12-22",
+  "last_attempt": "2026-12-22",
   "refresh_warnings": [
     "sdomm: 403 Client Error: Forbidden for url: https://www.tbs-sct.canada.ca/ap/list-liste/sdomm-csdgm-eng.asp",
     "cae: 403 Client Error: Forbidden for url: https://www.tbs-sct.canada.ca/ap/list-liste/cae-dpv-eng.asp",
@@ -150,24 +150,24 @@
     "project-management: 403 Client Error: Forbidden for url: https://www.tbs-sct.canada.ca/ap/list-liste/sdoppm-csdgpp-eng.asp"
   ],
   "oic": {
-    "last_success": "2026-12-21",
-    "source_url": "https://raw.githubusercontent.com/PatLittle/oic-data/1587d65d2d49aec2beb9ed093416d25fcc3f5fd3/processed-csvs/orders.csv",
+    "last_success": "2026-12-22",
+    "source_url": "https://raw.githubusercontent.com/PatLittle/oic-data/c8b02e9e32f48224fc97209a1c7a45bd1c8b60e7/processed-csvs/orders.csv",
     "sha256": "aeb755bd50f3cc65ac0d35d597c0d6ea518018aeb8b36933ca583ba214dc634e",
     "bytes": 24087518,
     "order_count": 67771,
     "matched_order_count": 7984,
     "person_key_count": 3443,
     "latest_order_date": "2026-12-17",
-    "source_commit": "1587d65d2d49aec2beb9ed093416d25fcc3f5fd3",
+    "source_commit": "c8b02e9e32f48224fc97209a1c7a45bd1c8b60e7",
     "status": "current",
     "match_method": "complete observed normalized name in order precis"
   },
-  "external_last_attempt": "2026-12-21",
+  "external_last_attempt": "2026-12-22",
   "external_refresh_warnings": [],
   "name_normalization_version": 3,
   "nicknames": {
     "status": "current",
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "url": "https://raw.githubusercontent.com/carltonnorthern/nicknames/master/names.csv",
     "sha256": "e6a4e5a55ca5b47a4146dbc118f26c71c63053d4b79ca9659de8e74efb65847e",
     "relationship_rows": 2827
